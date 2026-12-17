@@ -90,16 +90,8 @@ h2 em,h1 em{font-style:normal;color:var(--red)}
 
 .panel{position:relative;border:var(--line) solid var(--ink);background:var(--white);box-shadow:8px 8px 0 var(--ink);overflow:hidden}
 .hero-art{position:relative;aspect-ratio:4/5;height:min(70vh,640px);width:auto;max-width:100%;justify-self:end}
-.hero-art .speed{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 55%, var(--ink) 0deg .55deg, transparent .55deg 4.5deg);-webkit-mask:radial-gradient(circle at 50% 55%, transparent 26%, #000 62%);mask:radial-gradient(circle at 50% 55%, transparent 26%, #000 62%);opacity:.85}
-.hero-art .tone{position:absolute;inset:0;background:var(--tone);opacity:.5}
+.hero-art .retrato{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .hero-art .kata{position:absolute;right:14px;top:14px;writing-mode:vertical-rl;font-family:var(--display);font-size:clamp(28px,3vw,44px);color:var(--red);background:var(--white);border:var(--line) solid var(--ink);padding:10px 6px;line-height:1}
-.code{position:absolute;left:8%;right:8%;top:50%;transform:translateY(-45%) rotate(-2deg);background:var(--ink);color:#e8e3d6;border:var(--line) solid var(--ink);box-shadow:6px 6px 0 var(--red);font:500 clamp(12px,1vw,14.5px)/1.75 ui-monospace,"Cascadia Code",Consolas,monospace;padding:0 0 16px}
-.code .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;border-bottom:2px solid #333;margin-bottom:12px}
-.code .bar i{width:11px;height:11px;border-radius:50%;background:#555}
-.code .bar i:first-child{background:var(--red)}
-.code .bar span{margin-left:8px;color:#9d978a;font-size:12px}
-.code pre{padding:0 18px;white-space:pre-wrap}
-.code .k{color:#ff7a6e}.code .s{color:#f4d58d}.code .c{color:#8a857a}.code .t{color:#9ed4c4}
 .bubble{position:absolute;left:6%;bottom:6%;background:var(--white);border:var(--line) solid var(--ink);border-radius:50% / 46%;padding:22px 30px;font-weight:900;font-size:clamp(15px,1.3vw,19px);text-align:center;max-width:62%;line-height:1.3}
 .bubble::after{content:"";position:absolute;right:18%;top:-22px;width:26px;height:26px;background:var(--white);border-left:var(--line) solid var(--ink);border-top:var(--line) solid var(--ink);transform:skewX(-28deg) rotate(14deg)}
 
@@ -149,7 +141,6 @@ h2 em,h1 em{font-style:normal;color:var(--red)}
 .role{font-family:var(--display);font-size:clamp(20px,2.3vw,32px);line-height:1.2;margin-top:18px}
 .hero h1{font-size:clamp(50px,min(7.4vw,14vh),112px)}
 .hero-art .kata{font-size:clamp(22px,2.3vw,34px)}
-.hero-art .code{top:53%}
 .shops{display:grid;gap:clamp(28px,4vw,44px);margin-top:clamp(32px,5vh,52px)}
 .card.shop{display:grid;grid-template-columns:1.15fr 1fr;gap:0;padding:0}
 .shop.flip .captura{order:2;border-right:0;border-left:var(--line) solid var(--ink)}
@@ -214,7 +205,7 @@ footer a{color:var(--paper)}
   .captura,.shop.flip .captura{order:0;min-height:0;aspect-ratio:16/10;border:0;border-bottom:var(--line) solid var(--ink)}
   .nav ul li:not(:last-child){display:none}
   .hero .wrap,.profile .wrap{grid-template-columns:1fr}
-  .hero-art{aspect-ratio:5/4;height:auto;width:100%;justify-self:stretch}
+  .hero-art{aspect-ratio:4/5;height:auto;width:100%;justify-self:stretch}
   .frames{grid-template-columns:1fr}
   .frame{grid-column:auto}
   .portrait{max-width:420px;width:100%}
@@ -229,9 +220,8 @@ footer a{color:var(--paper)}
   .strip div{border-right:0;border-bottom:var(--line) solid var(--ink)}
   .strip div:last-child{border-bottom:0}
   .bubble{max-width:80%;padding:16px 20px}
-  .hero-art{aspect-ratio:1/1.1}
+  .hero-art{aspect-ratio:4/5}
   .hero-art .kata{display:none}
-  .hero-art .code{left:5%;right:5%;top:40%}
   .mail{width:100%;font-size:15px;padding:16px 10px;word-break:normal}
   .sfx{font-size:44px}
   .sfx.a{top:80px}.sfx.b{display:none}
@@ -273,23 +263,13 @@ footer a{color:var(--paper)}
         <p class="lede e" style="--d:2">He terminado Desarrollo de Aplicaciones Web y busco mi primer empleo como desarrollador. Aquí tienes mis proyectos: tiendas online en PHP y webs en JavaScript que puedes probar.</p>
         <div class="actions e" style="--d:3">
           <a class="btn" href="#tiendas">Ver mis proyectos</a>
-          <a class="btn alt" href="https://github.com/Neestor63" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn alt" href="cv-nestor-cabrera.pdf" download>Descargar CV</a>
         </div>
         <p class="fact e" style="--d:4"><a class="link" href="mailto:nestorcabrera548@gmail.com?subject=Oferta%20de%20trabajo%20para%20N%C3%A9stor">nestorcabrera548@gmail.com</a></p>
       </div>
       <div class="panel hero-art" aria-hidden="true">
-        <div class="tone"></div>
-        <div class="speed"></div>
+        <img class="retrato" src="img/nestor-manga.jpg" alt="" width="1086" height="1448" fetchpriority="high">
         <div class="kata">ネストル</div>
-        <div class="code">
-          <div class="bar"><i></i><i></i><i></i><span>nestor.php</span></div>
-<pre><span class="k">$nestor</span> = [
-  <span class="s">'título'</span>  => <span class="t">'DAW'</span>,
-  <span class="s">'stack'</span>   => [<span class="t">'PHP'</span>, <span class="t">'JS'</span>, <span class="t">'SQL'</span>],
-  <span class="s">'busca'</span>   => <span class="t">'primer empleo'</span>,
-];
-<span class="c">// siguiente capítulo: tu equipo</span></pre>
-        </div>
         <div class="bubble">¡Listo para empezar!</div>
       </div>
     </div>
@@ -377,7 +357,7 @@ footer a{color:var(--paper)}
       <div>
         <p class="chap"><i>第4話</i> Sobre mí</p>
         <h2>Del servidor a la <em>pantalla</em></h2>
-        <p class="bio">Soy titulado en Desarrollo de Aplicaciones Web. En mis proyectos he trabajado las dos partes: PHP, sesiones y bases de datos por detrás; HTML, CSS y JavaScript por delante. Ahora quiero seguir aprendiendo dentro de un equipo.</p>
+        <p class="bio">Soy titulado en Desarrollo de Aplicaciones Web e hice mis prácticas en posicionamiento SEO y WordPress. En mis proyectos he trabajado las dos partes: PHP, sesiones y bases de datos por detrás; HTML, CSS y JavaScript por delante. Ahora quiero seguir aprendiendo dentro de un equipo.</p>
         <ul class="stack" aria-label="Tecnologías">
           <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="22" height="22">HTML</li>
           <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="22" height="22">CSS</li>
@@ -387,9 +367,10 @@ footer a{color:var(--paper)}
           <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" width="22" height="22">SQL</li>
           <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="22" height="22">Git</li>
           <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="22" height="22">Docker</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-plain.svg" alt="" width="22" height="22">WordPress</li>
         </ul>
         <div class="strip">
-          <div><b>Formación</b><p>Técnico Superior en Desarrollo de Aplicaciones Web (DAW).</p></div>
+          <div><b>Formación</b><p>Técnico Superior en DAW, IES Ana Luisa Benítez, 2026.</p></div>
           <div><b>Busco</b><p>Un puesto junior en desarrollo web, frontend, backend o full stack.</p></div>
           <div><b>Dónde</b><p>En Las Palmas de Gran Canaria o en remoto.</p></div>
         </div>
@@ -408,6 +389,7 @@ footer a{color:var(--paper)}
       <p class="lede">Escríbeme y hablamos del puesto, de mis proyectos o de una prueba técnica.</p>
       <a class="mail" href="mailto:nestorcabrera548@gmail.com?subject=Oferta%20de%20trabajo%20para%20N%C3%A9stor">nestorcabrera548@gmail.com</a>
       <ul class="socials">
+        <li><a class="link" href="cv-nestor-cabrera.pdf" download>Descargar CV</a></li>
         <li><a class="link" href="https://github.com/Neestor63" target="_blank" rel="noopener">GitHub</a></li>
         <li><a class="link" href="https://www.linkedin.com/in/nestorcabreraalonso" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
